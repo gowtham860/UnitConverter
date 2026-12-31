@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Unit Converter</string>
+    <string name="app_title">UNIT CONVERTER</string>
+    <string name="app_subtitle">Convert measurements easily</string>
+    <string name="select_category">Select Category</string>
+    <string name="enter_value">Enter Value</string>
+    <string name="input_hint">Enter a number</string>
+    <string name="from_unit">From Unit</string>
+    <string name="to_unit">To Unit</string>
+    <string name="convert">CONVERT</string>
+    <string name="result_placeholder">Result will appear here</string>
+</resources>
